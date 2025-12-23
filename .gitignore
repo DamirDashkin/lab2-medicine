@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Папка с результатами
+results/
+
+# Виртуальная среда (замени venv на имя своей папки, если другое)
+venv/
+env/
+.env/
+
+# IDE и системные файлы
+*.swp
+.DS_Store
+.idea/
+.vscode/
